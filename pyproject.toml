@@ -13,3 +13,9 @@ dependencies = ["open-data-products>=1.0.0.dev1,<2"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.data-files]
+"share/open-data-products/open-data-products-openmetadata/skills/odp-openmetadata" = ["skills/odp-openmetadata/*.md"]
+"share/open-data-products/open-data-products-openmetadata/skills/odp-openmetadata-contract" = ["skills/odp-openmetadata-contract/*.md"]
+"share/open-data-products/open-data-products-openmetadata/skills/odp-openmetadata-discover" = ["skills/odp-openmetadata-discover/*.md"]
+"share/open-data-products/open-data-products-openmetadata/skills/odp-openmetadata-write" = ["skills/odp-openmetadata-write/*.md"]
